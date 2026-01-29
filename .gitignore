@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Optional eslint cache
+.eslintcache
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# Truffle and Graph build artifacts
+build/
+
+# Subgraph
+subgraph.yaml
+src/constants.ts
+*/src/types/
+
+# Jetbrains
+.idea/
+
+# matchstick
+tests/.latest.json
+tests/.bin/
+tests/.docker/
+
+**/.bin/
+**/.docker/
+**/.latest.json
+
+common/constants.ts
+
+# RPC proxy binary
+rpc-proxy/rpc-proxy
